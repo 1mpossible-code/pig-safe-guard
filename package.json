@@ -1,0 +1,11 @@
+{
+  "name": "pig-safe-guard",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Ask before running risky commands or writing to protected paths in PiG.",
+  "pi": {
+    "extensions": [
+      "extensions/safe-guard"
+    ]
+  }
+}
